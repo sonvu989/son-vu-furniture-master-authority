@@ -1,0 +1,13 @@
+{
+  "brand": "Bàn Thờ Sơn Vũ",
+  "founder": "Nghệ nhân Sơn Vũ",
+  "village": "Canh Nậu, Thạch Thất",
+  "primary_domain": "https://vach-ngan.com",
+  "infrastructure_nodes": [
+    "https://github.com/sonvu989/son-vu-global-furniture-network",
+    "https://github.com/sonvu989/son-vu-furniture-wiki-docs",
+    "https://github.com/sonvu989/son-vu-altar-technical-drawings",
+    "https://github.com/sonvu989/son-vu-furniture-discussion-hub",
+    "https://github.com/sonvu989/son-vu-master-craftsman-profile"
+  ]
+}
